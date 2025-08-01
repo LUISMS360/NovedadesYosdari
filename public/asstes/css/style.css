@@ -1,0 +1,397 @@
+
+/* Color para el nav Principal */
+/* ------------------------------- */
+
+ html, body {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.bg-fucsia {
+    background-color: #e83e8c;
+}
+.nav-item{
+    color: white;    
+}
+.nav-item:hover{
+    color: rgb(101, 99, 99); 
+}
+
+
+.box-nav-item{
+    padding: 0.5px 8px;
+    border-radius: 8px;
+    margin-left: 10px;    
+    border: 1px solid transparent;
+}
+.box-nav-item:hover{
+    transition: background-color 1s;
+    transition: border 1s;
+    background-color: #e9335d;
+    border: 1px solid red;
+}
+
+.carousel-caption {
+    background-color: rgba(255, 255, 255, 0.7); /* fondo blanco con transparencia */
+    color: #000; /* texto negro */
+    padding: 1rem;
+    border-radius: 8px;
+}
+.carousel-custom {
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    max-width: 1300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Imágenes del carrusel */
+.carousel-custom .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Carrusel en pantallas pequeñas (celulares) */
+@media (max-width: 768px) {
+    .carousel-custom {
+        height: 250px; /* menos alto para móviles */
+    }
+
+    .carousel-caption {
+        font-size: 14px;
+        padding-bottom: 20px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 16px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+    }
+    .box-divisor{
+        width: 100%;
+    }
+}
+
+/* ---------------------------- */
+
+
+/* Contenedor */
+
+.container{
+    margin-top: 10px ;
+}
+/* ---------------------- */
+
+
+/* box-divisor */
+
+.box-divisor{
+    max-width:  1300px;
+    color:#e83e8c;
+    margin: 5px;
+    margin: auto;
+    text-align: left;
+    font-size: 2.0em;
+}
+
+.box-img-publicidad{
+    max-width: 600px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 1.5%;
+}
+.box-img-publicidad-item{
+    width: 300px;    
+}
+.box-img-publicidad-item img{
+    height: 100%;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.contendor-img-publicidad{
+    display: flex;
+    max-width: 1300px;
+    flex-direction: row;  
+    justify-content: center;
+    margin: auto;   
+    margin-bottom: 5%;
+    margin-top: 5%;
+}
+@media (max-width: 768px) {
+    .box-img-publicidad {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        max-width: 100%;
+    }
+
+    .box-img-publicidad-item {
+        width: 90%; /* o 100% según tu diseño */
+    }
+
+    .contendor-img-publicidad {
+        flex-direction: column;
+        padding: 0 10px;
+        max-width: 100%;
+    }
+}
+
+
+/* Estilo carta */
+
+
+.custom-card{
+    max-width: 300px;
+    height: 420px;
+    margin: 10px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+    background-color: #fff;
+}
+
+.custom-card:hover , .card-inicial:hover {
+    transform: translateY(-5px);
+}
+
+.custom-card img{
+    height: 180px;
+    object-fit: cover;
+}
+
+.custom-card .card-body, .card-inicial .card-body {
+    padding: 1.25rem;
+}
+
+.custom-card .btn, .card-inicial .card-body {
+    width: 100%;
+    border-radius: 8px;
+}
+.card-inicial img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-inicial{
+    max-width: 300px;
+    height: 280px;
+    margin: 10px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+    background-color: #fff;
+}
+
+
+/* Diseño de acordeon */
+
+.box-categorias {
+    display: flex;
+    flex-direction: column;  
+    align-self: center;
+}
+
+.box-categorias-item {
+    max-width: 90%;
+    margin: 2px;
+    margin-left: 5%;
+}
+
+.categorias-contenedor {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+    padding: 10px;
+    flex-wrap: wrap; /* Por si no cabe en una sola línea */
+}
+
+.categorias-contenedor-item {
+    flex: 1;
+    max-width: 50%;
+    box-sizing: border-box;
+}
+
+/* Imágenes */
+.col {
+    height: 300px;
+}
+
+.col img {
+    height: 100%;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* IDs personalizados */
+/* #categorias {
+    max-width: 25%;
+}
+#img {
+    max-width: 70%;
+    margin: 20px;
+} */
+
+/* --- Media Query para móviles (pantallas menores a 768px) --- */
+@media (max-width: 768px) {
+    .categorias-contenedor {
+        flex-direction: column-reverse; /* Cambia a vertical en móviles */
+
+        padding: 5px;
+    }
+
+    .categorias-contenedor-item {
+        max-width: 100%;
+    }
+
+    .col {
+        height: 100px; /* Más bajo para móviles */
+    }
+
+    /* #categorias,
+    #img {
+        max-width: 100%;
+        margin: 10px 0;
+    } */
+
+    .box-categorias-item {
+        max-width: 100%;
+        margin-left: 0;
+    }
+    .box-divisor{
+        color:#e83e8c;
+        margin: 5px;
+        text-align: center;
+        font-size: 1.8em;
+    }
+}
+
+
+/* Botones */
+
+.btn-product-inicio{
+    font-size: 1.2em;
+}
+.btn-ver-producto{
+    background-color: #48e;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 10px;    
+    text-decoration: none;
+}
+.btn-ver-producto:hover{
+    box-shadow: 0 0 25px 0 rgb(84, 149, 248);
+    transition: box-shadow, 0.5s ;
+    color: white;
+}
+
+
+/* Contenedor Producto */
+
+.box-product-unit {
+  display: grid;
+  grid-template-areas:
+    "image specs"
+    "desc desc";
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.product-image {
+  grid-area: image;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.product-specs {
+  grid-area: specs;
+}
+
+.product-description {
+  grid-area: desc;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .box-product-unit {
+    grid-template-areas:
+      "image"
+      "specs"
+      "desc";
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .acordeon-categorias {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+
+.scroll-box {
+    max-height: 500px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+.navbar-brand {
+  color: white;
+}
+
+.navbar-brand:hover {
+  color: black !important;
+  text-decoration: none;
+}
+.user-menu {
+  display: inline-block;
+}
+
+.logout-option {
+  top: 100%;
+  left: 0;
+  background-color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: none;
+  z-index: 1000;
+  white-space: nowrap;
+}
+
+.user-menu:hover .logout-option {
+  display: block;
+}
