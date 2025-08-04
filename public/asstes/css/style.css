@@ -155,52 +155,7 @@ main {
 }
 
 
-/* Estilo carta */
 
-
-.custom-card{
-    max-width: 300px;
-    height: 420px;
-    margin: 10px auto;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    border-radius: 12px;
-    overflow: hidden;
-    transition: transform 0.2s ease;
-    background-color: #fff;
-}
-
-.custom-card:hover , .card-inicial:hover {
-    transform: translateY(-5px);
-}
-
-.custom-card img{
-    height: 180px;
-    object-fit: cover;
-}
-
-.custom-card .card-body, .card-inicial .card-body {
-    padding: 1.25rem;
-}
-
-.custom-card .btn, .card-inicial .card-body {
-    width: 100%;
-    border-radius: 8px;
-}
-.card-inicial img {
-    height: 200px;
-    object-fit: cover;
-}
-
-.card-inicial{
-    max-width: 300px;
-    height: 280px;
-    margin: 10px auto;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    border-radius: 12px;
-    overflow: hidden;
-    transition: transform 0.2s ease;
-    background-color: #fff;
-}
 
 
 /* Diseño de acordeon */
@@ -243,14 +198,6 @@ main {
     object-fit: cover;
 }
 
-/* IDs personalizados */
-/* #categorias {
-    max-width: 25%;
-}
-#img {
-    max-width: 70%;
-    margin: 20px;
-} */
 
 /* --- Media Query para móviles (pantallas menores a 768px) --- */
 @media (max-width: 768px) {
@@ -395,3 +342,74 @@ main {
 .user-menu:hover .logout-option {
   display: block;
 }
+.card-ajustada {
+    max-height: 400px; /* Ajusta a lo que necesites */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+ @media (max-width: 768px) {
+    .object-position-sm-start {
+      object-position: top right !important;
+    }
+  }
+  .container-login {
+  background: linear-gradient(135deg, #e83e8c 0%, #fddde6 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.login-card {
+  background-color: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-control:focus {
+  border-color: #e83e8c;
+  box-shadow: 0 0 0 0.2rem rgba(232, 62, 140, 0.25);
+}
+
+.btn-fucsia {
+  background-color: #e83e8c;
+  color: white;
+}
+
+.btn-fucsia:hover {
+  background-color: #c9307a;
+  color: white;
+}
+.btn-pink {
+  background-color: #e83e8c;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color: #d63384;
+  color: white;
+}
+.payment-card {
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+      border-radius: 1rem;
+      border: none;
+    }
+    .payment-header {
+      border-bottom: 2px solid #0d6efd;
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+    }
+    .paypal-logo {
+      height: 60px;
+      filter: drop-shadow(0 2px 2px rgba(0,0,0,0.2));
+    }

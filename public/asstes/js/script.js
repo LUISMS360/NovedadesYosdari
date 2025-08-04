@@ -1,5 +1,4 @@
 const productoModal = document.getElementById('productoModal');
-
 productoModal.addEventListener('show.bs.modal', function (event) {
   const trigger = event.relatedTarget;
 
